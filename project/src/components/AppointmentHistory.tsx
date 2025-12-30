@@ -37,7 +37,7 @@ export const AppointmentHistory: React.FC = () => {
 
   const handleJoinVideoCall = (appointment: Appointment) => {
     // In a real app, you would get the doctor's name from the doctor service
-    const doctorName = 'Sarah Johnson'; // Mock doctor name
+    const doctorName = 'Dr. Aditya Verma'; // Mock doctor name
     setActiveVideoCall({
       doctorName,
       appointmentId: appointment.id
